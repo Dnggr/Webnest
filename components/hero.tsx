@@ -1,14 +1,49 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
 
-const example = "Aling Nena's Bakery";
+const examples = [
+  "Aling Nena's Bakery",
+  "Kuya Jun's Lechon House",
+  "Tita Baby's Salon",
+];
+
+const headline = "Your business deserves to be found online.".split(" ");
 
 export function Hero() {
   const [typed, setTyped] = useState("");
-  const name = typed.trim() || example;
-  const address = `${name.toLowerCase().replace(/[^a-z0-9]+/g, "")}.com`;
+  const [demo, setDemo] = useState(examples[0]);
+  const [touched, setTouched] = useState(false);
+
+  useEffect(() => {
+    if (touched) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let word = 0;
+    let length = examples[0].length;
+    let step = -1;
+    let wait = 30;
+    const timer = setInterval(() => {
+      if (wait > 0) {
+        wait -= 1;
+        return;
+      }
+      length += step;
+      setDemo(examples[word].slice(0, length));
+      if (length === 0) {
+        word = (word + 1) % examples.length;
+        step = 1;
+      } else if (length === examples[word].length) {
+        step = -1;
+        wait = 30;
+        if (word === 0) clearInterval(timer);
+      }
+    }, 70);
+    return () => clearInterval(timer);
+  }, [touched]);
+
+  const name = touched ? typed.trim() || examples[0] : demo;
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
   return (
     <section
@@ -17,47 +52,67 @@ export function Hero() {
     >
       <div>
         <h1 className="font-display text-[clamp(2.75rem,7vw,5.25rem)] font-extrabold leading-[0.95] tracking-tight">
-          Your business deserves to be found online.
+          {headline.map((word, index) => (
+            <span key={index}>
+              <span
+                className="rise inline-block"
+                style={{ animationDelay: `${index * 70}ms` }}
+              >
+                {word}
+              </span>{" "}
+            </span>
+          ))}
         </h1>
-        <p className="mt-6 max-w-md text-lg leading-relaxed">
-          We build simple, fast websites for local businesses. Type your
-          business name and see it online.
-        </p>
-        <label htmlFor="business" className="mt-8 block font-semibold">
-          Your business name
-        </label>
-        <input
-          id="business"
-          type="text"
-          value={typed}
-          onChange={(event) => setTyped(event.target.value)}
-          placeholder={example}
-          maxLength={40}
-          autoComplete="off"
-          className="mt-2 w-full max-w-md rounded-xl border-2 border-white bg-white px-4 py-3 text-lg text-ink placeholder:text-ink/50"
-        />
-        <a
-          href={site.messenger}
-          className="mt-6 inline-block rounded-full bg-mango px-7 py-4 text-lg font-bold text-ink hover:bg-white"
-        >
-          Message us on Messenger
-        </a>
+        <div className="rise" style={{ animationDelay: "600ms" }}>
+          <p className="mt-6 max-w-md text-lg leading-relaxed">
+            We build simple, fast websites for local businesses. Type your
+            business name and see it online.
+          </p>
+          <label htmlFor="business" className="mt-8 block font-semibold">
+            Your business name
+          </label>
+          <input
+            id="business"
+            type="text"
+            value={typed}
+            onChange={(event) => setTyped(event.target.value)}
+            onFocus={() => setTouched(true)}
+            placeholder={examples[0]}
+            maxLength={40}
+            autoComplete="off"
+            className="mt-2 w-full max-w-md rounded-xl border-2 border-white bg-white px-4 py-3 text-lg text-ink placeholder:text-ink/50"
+          />
+          <a
+            href={site.messenger}
+            className="lift mt-6 inline-block rounded-full bg-mango px-7 py-4 text-lg font-bold text-ink hover:bg-white"
+          >
+            Message us on Messenger
+          </a>
+        </div>
       </div>
 
       <div
-        aria-live="polite"
-        className="overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-mango)]"
+        aria-live={touched ? "polite" : "off"}
+        className="land overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-mango)]"
       >
         <div className="flex items-center gap-3 border-b border-line bg-paper px-4 py-3">
-          <span className="h-3 w-3 shrink-0 rounded-full bg-leaf" />
+          <span className="relative h-3 w-3 shrink-0">
+            <span className="ping absolute inset-0 rounded-full bg-leaf" />
+            <span className="absolute inset-0 rounded-full bg-leaf" />
+          </span>
           <span className="min-w-0 flex-1 truncate rounded-full bg-white px-4 py-1 text-sm">
-            {address}
+            {slug || "yourbusiness"}.com
           </span>
           <span className="text-sm font-semibold text-leaf">Online</span>
         </div>
         <div className="px-6 py-10 sm:px-10 sm:py-14">
-          <p className="break-words font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
+          <p className="min-h-[2em] break-words font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
             {name}
+            {!touched && (
+              <span aria-hidden="true" className="caret font-normal">
+                |
+              </span>
+            )}
           </p>
           <p className="mt-4 text-lg">
             Open today. Find us, see what we offer and send a message.

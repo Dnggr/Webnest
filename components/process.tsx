@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import { steps } from "@/lib/site";
 
 const spans: Record<number, string> = {
@@ -7,16 +10,40 @@ const spans: Record<number, string> = {
 };
 
 export function Process() {
+  const list = useRef<HTMLOListElement>(null);
+
+  useEffect(() => {
+    const labels = list.current?.querySelectorAll(".wipe") ?? [];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          entry.target.classList.replace("armed", "seen");
+          observer.unobserve(entry.target);
+        }
+      },
+      { rootMargin: "0px 0px -15% 0px" },
+    );
+    for (const label of labels) {
+      label.classList.add("armed");
+      observer.observe(label);
+    }
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section id="process" className="bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
         <h2 className="font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
           Online in 7 days
         </h2>
-        <ol className="mt-12 grid gap-8 lg:grid-cols-7 lg:gap-3">
-          {steps.map((step) => (
+        <ol ref={list} className="mt-12 grid gap-8 lg:grid-cols-7 lg:gap-3">
+          {steps.map((step, index) => (
             <li key={step.label} className={spans[step.days]}>
-              <p className="w-fit rounded-full bg-indigo px-4 py-2 font-semibold text-white lg:w-auto">
+              <p
+                className="wipe w-fit rounded-full bg-indigo px-4 py-2 font-semibold text-white lg:w-auto"
+                style={{ animationDelay: `${index * 250}ms` }}
+              >
                 {step.label}
               </p>
               <h3 className="mt-5 font-display text-2xl font-bold">

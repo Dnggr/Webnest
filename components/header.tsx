@@ -3,6 +3,7 @@ import { site } from "@/lib/site";
 const links = [
   { href: "#services", label: "Services" },
   { href: "#process", label: "How it works" },
+  { href: "#pricing", label: "Pricing" },
   { href: "#about", label: "About" },
 ];
 
@@ -24,7 +25,7 @@ export function Header() {
         ))}
         <a
           href="#contact"
-          className="rounded-full border-2 border-white px-4 py-2 font-semibold hover:bg-white hover:text-indigo"
+          className="lift rounded-full border-2 border-white px-4 py-2 font-semibold hover:bg-white hover:text-indigo"
         >
           Message us
         </a>
