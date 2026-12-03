@@ -3,7 +3,7 @@ export const site = {
   tagline: "Websites for local businesses",
   description:
     "Webnest builds simple, fast websites that help local businesses get found online.",
-  messenger: "https://m.me/your-page",
+  messenger: "https://m.me/Webnest.Incorp",
   email: "incwebnest@gmail.com",
   phone: "+63 900 000 0000",
   tawk: { propertyId: "", widgetId: "" },
