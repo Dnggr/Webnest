@@ -6,11 +6,12 @@ import { Hero } from "@/components/hero";
 import { Pricing } from "@/components/pricing";
 import { Process } from "@/components/process";
 import { Services } from "@/components/services";
+import { Team } from "@/components/team";
 
 export default function Home() {
   return (
     <>
-      <div className="bg-indigo text-white">
+      <div className="bg-ink text-white">
         <Header />
         <Hero />
       </div>
@@ -19,6 +20,7 @@ export default function Home() {
         <Process />
         <Pricing />
         <About />
+        <Team />
         <Contact />
       </main>
       <Footer />

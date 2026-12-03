@@ -9,6 +9,30 @@ export const site = {
   tawk: { propertyId: "", widgetId: "" },
 };
 
+export const team = [
+  {
+    name: "John Joshua Manlangit",
+    role: "Full-stack developer",
+    text: "Builds web and mobile apps from end to end, from the screens people use to the database behind them.",
+    tools: "JavaScript, Flutter, Supabase, PostgreSQL",
+    github: "https://github.com/Dnggr",
+  },
+  {
+    name: "Mark Angelo Jocson",
+    role: "Front-end developer",
+    text: "Builds the parts of a website people see and use, and makes sure they are fast and work well on phones.",
+    tools: "HTML, CSS, JavaScript, Firebase",
+    github: "https://github.com/j0csxy",
+  },
+  {
+    name: "Yoshiaki Matsumoto",
+    role: "Developer, networking and systems",
+    text: "Looks after the technical side behind a website, with a background in networking and troubleshooting.",
+    tools: "C#, Python, Git and GitHub",
+    github: "",
+  },
+];
+
 export const services = [
   {
     name: "Website development",

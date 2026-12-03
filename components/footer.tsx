@@ -1,10 +1,17 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="bg-ink text-white">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-2 px-5 py-8 sm:px-8">
-        <p className="font-display text-xl font-extrabold">{site.name}</p>
+    <footer className="bg-white">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-10 sm:px-8">
+        <Image
+          src="/logo.png"
+          alt={site.name}
+          width={568}
+          height={360}
+          className="h-20 w-auto"
+        />
         <p>{site.tagline}</p>
       </div>
     </footer>

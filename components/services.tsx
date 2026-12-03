@@ -6,7 +6,7 @@ export function Services() {
       id="services"
       className="mx-auto grid max-w-6xl gap-8 px-5 py-20 sm:px-8 lg:grid-cols-[1fr_2fr] lg:py-28"
     >
-      <h2 className="font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
+      <h2 className="font-display text-4xl font-extrabold leading-none sm:text-5xl">
         What we do
       </h2>
       <ul className="border-t border-line">

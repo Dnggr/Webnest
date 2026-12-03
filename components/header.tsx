@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 
 const links = [
@@ -5,13 +6,21 @@ const links = [
   { href: "#process", label: "How it works" },
   { href: "#pricing", label: "Pricing" },
   { href: "#about", label: "About" },
+  { href: "#team", label: "Team" },
 ];
 
 export function Header() {
   return (
     <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
-      <a href="#top" className="font-display text-2xl font-extrabold">
-        {site.name}
+      <a href="#top">
+        <Image
+          src="/logo-mark.png"
+          alt={site.name}
+          width={345}
+          height={160}
+          priority
+          className="h-9 w-auto invert"
+        />
       </a>
       <nav aria-label="Main" className="flex items-center gap-7">
         {links.map((link) => (
@@ -25,7 +34,7 @@ export function Header() {
         ))}
         <a
           href="#contact"
-          className="lift rounded-full border-2 border-white px-4 py-2 font-semibold hover:bg-white hover:text-indigo"
+          className="lift rounded-full border-2 border-white px-4 py-2 font-semibold hover:bg-white hover:text-ink"
         >
           Message us
         </a>

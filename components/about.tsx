@@ -4,7 +4,7 @@ export function About() {
       id="about"
       className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28"
     >
-      <h2 className="font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
+      <h2 className="font-display text-4xl font-extrabold leading-none sm:text-5xl">
         About our team
       </h2>
       <p className="mt-8 max-w-3xl font-display text-2xl font-medium leading-snug sm:text-3xl">

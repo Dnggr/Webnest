@@ -1,10 +1,10 @@
 import { site } from "@/lib/site";
 
-const link = "font-display text-2xl font-bold underline underline-offset-4 hover:text-indigo sm:text-3xl";
+const link = "font-display text-2xl font-bold underline underline-offset-4 hover:text-line sm:text-3xl";
 
 export function Contact() {
   return (
-    <section id="contact" className="bg-mango">
+    <section id="contact" className="bg-ink text-white">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
         <h2 className="max-w-3xl font-display text-[clamp(2.5rem,6vw,4.5rem)] font-extrabold leading-[0.95] tracking-tight">
           Tell us about your business.

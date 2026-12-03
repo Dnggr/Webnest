@@ -1,12 +1,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-indigo: #23308f;
-  --color-mango: #ffc233;
-  --color-paper: #f6f8fc;
-  --color-ink: #151a33;
-  --color-leaf: #1f8a5b;
-  --color-line: #d9deec;
+  --color-ink: #000000;
+  --color-stone: #737373;
+  --color-line: #d4d4d4;
+  --color-paper: #f5f5f5;
   --font-display: var(--font-bricolage);
   --font-sans: var(--font-instrument);
 }
@@ -14,7 +12,7 @@
 :focus-visible {
   outline: 2px solid var(--color-ink);
   outline-offset: 2px;
-  box-shadow: 0 0 0 6px var(--color-mango);
+  box-shadow: 0 0 0 6px var(--color-white);
 }
 
 @keyframes rise {

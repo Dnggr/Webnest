@@ -84,7 +84,7 @@ export function Hero() {
           />
           <a
             href={site.messenger}
-            className="lift mt-6 inline-block rounded-full bg-mango px-7 py-4 text-lg font-bold text-ink hover:bg-white"
+            className="lift mt-6 inline-block rounded-full bg-white px-7 py-4 text-lg font-bold text-ink hover:bg-line"
           >
             Message us on Messenger
           </a>
@@ -93,20 +93,20 @@ export function Hero() {
 
       <div
         aria-live={touched ? "polite" : "off"}
-        className="land overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-mango)]"
+        className="land overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-stone)]"
       >
         <div className="flex items-center gap-3 border-b border-line bg-paper px-4 py-3">
           <span className="relative h-3 w-3 shrink-0">
-            <span className="ping absolute inset-0 rounded-full bg-leaf" />
-            <span className="absolute inset-0 rounded-full bg-leaf" />
+            <span className="ping absolute inset-0 rounded-full bg-ink" />
+            <span className="absolute inset-0 rounded-full bg-ink" />
           </span>
           <span className="min-w-0 flex-1 truncate rounded-full bg-white px-4 py-1 text-sm">
             {slug || "yourbusiness"}.com
           </span>
-          <span className="text-sm font-semibold text-leaf">Online</span>
+          <span className="text-sm font-semibold">Online</span>
         </div>
         <div className="px-6 py-10 sm:px-10 sm:py-14">
-          <p className="min-h-[2em] break-words font-display text-4xl font-extrabold leading-none text-indigo sm:text-5xl">
+          <p className="min-h-[2em] break-words font-display text-4xl font-extrabold leading-none sm:text-5xl">
             {name}
             {!touched && (
               <span aria-hidden="true" className="caret font-normal">
@@ -118,10 +118,10 @@ export function Hero() {
             Open today. Find us, see what we offer and send a message.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <span className="rounded-full bg-indigo px-5 py-2 font-semibold text-white">
+            <span className="rounded-full bg-ink px-5 py-2 font-semibold text-white">
               See our products
             </span>
-            <span className="rounded-full border-2 border-indigo px-5 py-2 font-semibold text-indigo">
+            <span className="rounded-full border-2 border-ink px-5 py-2 font-semibold">
               Get directions
             </span>
           </div>
