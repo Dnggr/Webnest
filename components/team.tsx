@@ -7,7 +7,7 @@ export function Team() {
         <h2 className="font-display text-4xl font-extrabold leading-none sm:text-5xl">
           Who builds your website
         </h2>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed">
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate">
           We are information technology students at Colegio de San Gabriel
           Arcangel in Bulacan. You talk directly to the people doing the work.
         </p>
@@ -16,14 +16,22 @@ export function Team() {
             <li key={member.name}>
               <h3 className="font-display text-2xl font-bold">{member.name}</h3>
               <p className="mt-1 font-semibold text-stone">{member.role}</p>
-              <p className="mt-4 leading-relaxed">{member.text}</p>
-              <p className="mt-4 leading-relaxed">Works with {member.tools}.</p>
+              <p className="mt-4 leading-relaxed text-slate">{member.text}</p>
+              <p className="mt-4 leading-relaxed text-slate">Works with {member.tools}.</p>
               {member.github && (
                 <a
                   href={member.github}
                   className="mt-4 inline-block font-semibold underline underline-offset-4 hover:text-stone"
                 >
                   GitHub profile
+                </a>
+              )}
+              {member.email && (
+                <a
+                  href={`mailto:${member.email}`}
+                  className="mt-4 inline-block break-all font-semibold underline underline-offset-4 hover:text-stone"
+                >
+                  {member.email}
                 </a>
               )}
             </li>

@@ -64,7 +64,7 @@ export function Hero() {
           ))}
         </h1>
         <div className="rise" style={{ animationDelay: "600ms" }}>
-          <p className="mt-6 max-w-md text-lg leading-relaxed">
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-line">
             We build simple, fast websites for local businesses. Type your
             business name and see it online.
           </p>
@@ -93,9 +93,9 @@ export function Hero() {
 
       <div
         aria-live={touched ? "polite" : "off"}
-        className="land overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-stone)]"
+        className="land overflow-hidden rounded-2xl bg-white text-ink shadow-[12px_12px_0_var(--color-silver)]"
       >
-        <div className="flex items-center gap-3 border-b border-line bg-paper px-4 py-3">
+        <div className="flex items-center gap-3 border-b border-line bg-mist px-4 py-3">
           <span className="relative h-3 w-3 shrink-0">
             <span className="ping absolute inset-0 rounded-full bg-ink" />
             <span className="absolute inset-0 rounded-full bg-ink" />
@@ -114,14 +114,14 @@ export function Hero() {
               </span>
             )}
           </p>
-          <p className="mt-4 text-lg">
+          <p className="mt-4 text-lg text-slate">
             Open today. Find us, see what we offer and send a message.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <span className="rounded-full bg-ink px-5 py-2 font-semibold text-white">
+            <span className="rounded-full bg-coal px-5 py-2 font-semibold text-white">
               See our products
             </span>
-            <span className="rounded-full border-2 border-ink px-5 py-2 font-semibold">
+            <span className="rounded-full border-2 border-coal px-5 py-2 font-semibold text-coal">
               Get directions
             </span>
           </div>

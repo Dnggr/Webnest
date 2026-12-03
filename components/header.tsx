@@ -27,7 +27,7 @@ export function Header() {
           <a
             key={link.href}
             href={link.href}
-            className="hidden underline-offset-4 hover:underline md:block"
+            className="hidden text-line underline-offset-4 hover:text-white hover:underline md:block"
           >
             {link.label}
           </a>

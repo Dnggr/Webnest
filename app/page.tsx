@@ -11,7 +11,7 @@ import { Team } from "@/components/team";
 export default function Home() {
   return (
     <>
-      <div className="bg-ink text-white">
+      <div className="bg-linear-to-br from-ink to-graphite text-white">
         <Header />
         <Hero />
       </div>

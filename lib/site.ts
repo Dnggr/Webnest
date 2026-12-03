@@ -4,7 +4,7 @@ export const site = {
   description:
     "Webnest builds simple, fast websites that help local businesses get found online.",
   messenger: "https://m.me/your-page",
-  email: "hello@example.com",
+  email: "incwebnest@gmail.com",
   phone: "+63 900 000 0000",
   tawk: { propertyId: "", widgetId: "" },
 };
@@ -16,6 +16,7 @@ export const team = [
     text: "Builds web and mobile apps from end to end, from the screens people use to the database behind them.",
     tools: "JavaScript, Flutter, Supabase, PostgreSQL",
     github: "https://github.com/Dnggr",
+    email: "",
   },
   {
     name: "Mark Angelo Jocson",
@@ -23,6 +24,7 @@ export const team = [
     text: "Builds the parts of a website people see and use, and makes sure they are fast and work well on phones.",
     tools: "HTML, CSS, JavaScript, Firebase",
     github: "https://github.com/j0csxy",
+    email: "",
   },
   {
     name: "Yoshiaki Matsumoto",
@@ -30,6 +32,7 @@ export const team = [
     text: "Looks after the technical side behind a website, with a background in networking and troubleshooting.",
     tools: "C#, Python, Git and GitHub",
     github: "",
+    email: "yoshiakialegria1@gmail.com",
   },
 ];
 

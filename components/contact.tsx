@@ -9,13 +9,13 @@ export function Contact() {
         <h2 className="max-w-3xl font-display text-[clamp(2.5rem,6vw,4.5rem)] font-extrabold leading-[0.95] tracking-tight">
           Tell us about your business.
         </h2>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed">
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-line">
           Message us and we will reply with what your website could look like
           and what it takes to get it online.
         </p>
         <dl className="mt-12 grid gap-8 md:grid-cols-3">
           <div>
-            <dt className="font-semibold">Messenger</dt>
+            <dt className="font-semibold text-silver">Messenger</dt>
             <dd className="mt-1">
               <a href={site.messenger} className={link}>
                 Message our page
@@ -23,7 +23,7 @@ export function Contact() {
             </dd>
           </div>
           <div>
-            <dt className="font-semibold">Email</dt>
+            <dt className="font-semibold text-silver">Email</dt>
             <dd className="mt-1">
               <a href={`mailto:${site.email}`} className={`${link} break-all`}>
                 {site.email}
@@ -31,7 +31,7 @@ export function Contact() {
             </dd>
           </div>
           <div>
-            <dt className="font-semibold">Phone and GCash</dt>
+            <dt className="font-semibold text-silver">Phone and GCash</dt>
             <dd className="mt-1">
               <a href={`tel:${site.phone.replace(/\s/g, "")}`} className={link}>
                 {site.phone}

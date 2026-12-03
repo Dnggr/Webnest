@@ -16,7 +16,7 @@ export function Services() {
             className="grid gap-2 border-b border-line py-6 sm:grid-cols-2 sm:gap-8"
           >
             <h3 className="font-display text-2xl font-bold">{service.name}</h3>
-            <p className="leading-relaxed">{service.text}</p>
+            <p className="leading-relaxed text-slate">{service.text}</p>
           </li>
         ))}
       </ul>

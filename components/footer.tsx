@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="bg-white">
+    <footer className="bg-paper">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-10 sm:px-8">
         <Image
           src="/logo.png"
@@ -12,7 +12,7 @@ export function Footer() {
           height={360}
           className="h-20 w-auto"
         />
-        <p>{site.tagline}</p>
+        <p className="text-slate">{site.tagline}</p>
       </div>
     </footer>
   );
