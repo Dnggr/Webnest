@@ -45,14 +45,6 @@ export function Projects() {
                         Visit the site
                       </a>
                     )}
-                    {project.code && (
-                      <a
-                        href={project.code}
-                        className="font-semibold underline underline-offset-4 hover:text-stone"
-                      >
-                        See the code
-                      </a>
-                    )}
                   </div>
                 </div>
               </details>

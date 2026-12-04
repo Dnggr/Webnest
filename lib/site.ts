@@ -96,7 +96,6 @@ export const projects = [
     tools: "HTML, CSS, JavaScript, Firebase, MediaPipe, TensorFlow.js",
     by: "Mark and Joshua",
     url: "",
-    code: "https://github.com/Dnggr/LinguaWave-an-Interactive-Sign-Language-Learning-System-for-Beginners",
   },
   {
     name: "Dragoon",
@@ -106,7 +105,6 @@ export const projects = [
     tools: "JavaScript, HTML Canvas, Node.js",
     by: "Joshua",
     url: "https://dragoon-six.vercel.app",
-    code: "https://github.com/Dnggr/dragoon",
   },
   {
     name: "Snakes and Ladders",
@@ -116,6 +114,5 @@ export const projects = [
     tools: "HTML, CSS, JavaScript",
     by: "Yoshi",
     url: "https://snl-lovat.vercel.app",
-    code: "https://github.com/yoshiakialegria1/Snake-and-Ladder",
   },
 ];
