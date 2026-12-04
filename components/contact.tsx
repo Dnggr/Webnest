@@ -1,4 +1,5 @@
 import { site } from "@/lib/site";
+import { ChatButton } from "@/components/chat-button";
 
 const link =
   "font-display text-2xl font-bold underline underline-offset-4 hover:text-line sm:text-3xl";
@@ -23,6 +24,16 @@ export function Contact() {
               </a>
             </dd>
           </div>
+          {site.tawk.propertyId && site.tawk.widgetId && (
+            <div>
+              <dt className="font-semibold text-silver">Live chat</dt>
+              <dd className="mt-1">
+                <ChatButton
+                  className={`${link} inline-flex items-center gap-3`}
+                />
+              </dd>
+            </div>
+          )}
           <div>
             <dt className="font-semibold text-silver">Email</dt>
             <dd className="mt-1">

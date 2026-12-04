@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
+import { ChatButton } from "@/components/chat-button";
 
 const examples = [
   "Aling Nena's Bakery",
@@ -82,12 +83,15 @@ export function Hero() {
             autoComplete="off"
             className="mt-2 w-full max-w-md rounded-xl border-2 border-white bg-white px-4 py-3 text-lg text-ink placeholder:text-ink/50"
           />
-          <a
-            href={site.messenger}
-            className="lift mt-6 inline-block rounded-full bg-white px-7 py-4 text-lg font-bold text-ink hover:bg-line"
-          >
-            Message us on Messenger
-          </a>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href={site.messenger}
+              className="lift inline-block rounded-full bg-white px-7 py-4 text-lg font-bold text-ink hover:bg-line"
+            >
+              Message us on Messenger
+            </a>
+            <ChatButton className="lift inline-flex items-center gap-3 rounded-full border-2 border-white px-7 py-4 text-lg font-bold hover:bg-coal" />
+          </div>
         </div>
       </div>
 
