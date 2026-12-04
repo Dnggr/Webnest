@@ -15,6 +15,8 @@ const instrument = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  alternates: { canonical: "/" },
   title: `${site.name} | ${site.tagline}`,
   description: site.description,
   openGraph: {

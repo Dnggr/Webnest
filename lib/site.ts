@@ -1,5 +1,6 @@
 export const site = {
   name: "Webnest",
+  url: "https://webnest-ph.vercel.app",
   tagline: "Websites for local businesses",
   description:
     "Webnest builds simple, fast websites that help local businesses get found online.",
