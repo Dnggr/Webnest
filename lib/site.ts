@@ -5,8 +5,8 @@ export const site = {
     "Webnest builds simple, fast websites that help local businesses get found online.",
   messenger: "https://m.me/Webnest.Incorp",
   email: "incwebnest@gmail.com",
-  phone: "+63 900 000 0000",
-  tawk: { propertyId: "", widgetId: "" },
+  phone: "",
+  tawk: { propertyId: "6b120fbafec45a3cf95acc49", widgetId: "1k8v8qsa7" },
 };
 
 export const team = [

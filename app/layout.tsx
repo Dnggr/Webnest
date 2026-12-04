@@ -17,13 +17,21 @@ const instrument = Instrument_Sans({
 export const metadata: Metadata = {
   title: `${site.name} | ${site.tagline}`,
   description: site.description,
+  openGraph: {
+    title: `${site.name} | ${site.tagline}`,
+    description: site.description,
+    siteName: site.name,
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   const { propertyId, widgetId } = site.tawk;
   return (
     <html lang="en" className={`${bricolage.variable} ${instrument.variable}`}>
-      <body className="bg-paper font-sans text-ink antialiased">{children}</body>
+      <body className="bg-paper font-sans text-ink antialiased">
+        {children}
+      </body>
       {propertyId && widgetId && (
         <Script
           src={`https://embed.tawk.to/${propertyId}/${widgetId}`}

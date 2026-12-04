@@ -1,6 +1,7 @@
 import { site } from "@/lib/site";
 
-const link = "font-display text-2xl font-bold underline underline-offset-4 hover:text-line sm:text-3xl";
+const link =
+  "font-display text-2xl font-bold underline underline-offset-4 hover:text-line sm:text-3xl";
 
 export function Contact() {
   return (
@@ -30,14 +31,19 @@ export function Contact() {
               </a>
             </dd>
           </div>
-          <div>
-            <dt className="font-semibold text-silver">Phone and GCash</dt>
-            <dd className="mt-1">
-              <a href={`tel:${site.phone.replace(/\s/g, "")}`} className={link}>
-                {site.phone}
-              </a>
-            </dd>
-          </div>
+          {site.phone && (
+            <div>
+              <dt className="font-semibold text-silver">Phone and GCash</dt>
+              <dd className="mt-1">
+                <a
+                  href={`tel:${site.phone.replace(/\s/g, "")}`}
+                  className={link}
+                >
+                  {site.phone}
+                </a>
+              </dd>
+            </div>
+          )}
         </dl>
       </div>
     </section>
