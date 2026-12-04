@@ -86,3 +86,33 @@ export const steps = [
     text: "Your website is online and ready to share with your customers.",
   },
 ];
+
+export const projects = [
+  {
+    name: "LinguaWave",
+    kind: "School capstone project, 2026",
+    text: "A web app that teaches beginners American Sign Language. It has video lessons, quizzes, progress tracking, and camera practice that follows your hand as you sign.",
+    tools: "HTML, CSS, JavaScript, Firebase, MediaPipe, TensorFlow.js",
+    by: "Mark and Joshua",
+    url: "",
+    code: "https://github.com/Dnggr/LinguaWave-an-Interactive-Sign-Language-Learning-System-for-Beginners",
+  },
+  {
+    name: "Dragoon",
+    kind: "Personal project",
+    text: "A multiplayer game that runs in the browser. You steer a dragon made of blocks, collect shards to grow, pick up weapons, and play online or against bots. No sign-up needed.",
+    tools: "JavaScript, HTML Canvas, Node.js",
+    by: "Joshua",
+    url: "https://dragoon-six.vercel.app",
+    code: "https://github.com/Dnggr/dragoon",
+  },
+  {
+    name: "Snakes and Ladders",
+    kind: "Personal project",
+    text: "The board game in the browser, with a new random board every game. Play with friends on one phone, against bots, or online with a room code.",
+    tools: "HTML, CSS, JavaScript",
+    by: "Yoshi",
+    url: "https://snl-lovat.vercel.app",
+    code: "https://github.com/yoshiakialegria1/Snake-and-Ladder",
+  },
+];

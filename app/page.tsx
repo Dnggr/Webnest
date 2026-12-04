@@ -5,6 +5,7 @@ import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { Pricing } from "@/components/pricing";
 import { Process } from "@/components/process";
+import { Projects } from "@/components/projects";
 import { Services } from "@/components/services";
 import { Team } from "@/components/team";
 
@@ -18,6 +19,7 @@ export default function Home() {
       <main>
         <Services />
         <Process />
+        <Projects />
         <Pricing />
         <About />
         <Team />
