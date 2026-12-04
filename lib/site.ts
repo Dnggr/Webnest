@@ -90,6 +90,7 @@ export const steps = [
 export const projects = [
   {
     name: "LinguaWave",
+    image: "/projects/linguawave.png",
     kind: "School capstone project, 2026",
     text: "A web app that teaches beginners American Sign Language. It has video lessons, quizzes, progress tracking, and camera practice that follows your hand as you sign.",
     tools: "HTML, CSS, JavaScript, Firebase, MediaPipe, TensorFlow.js",
@@ -99,6 +100,7 @@ export const projects = [
   },
   {
     name: "Dragoon",
+    image: "/projects/dragoon.png",
     kind: "Personal project",
     text: "A multiplayer game that runs in the browser. You steer a dragon made of blocks, collect shards to grow, pick up weapons, and play online or against bots. No sign-up needed.",
     tools: "JavaScript, HTML Canvas, Node.js",
@@ -108,6 +110,7 @@ export const projects = [
   },
   {
     name: "Snakes and Ladders",
+    image: "/projects/snakes-and-ladders.png",
     kind: "Personal project",
     text: "The board game in the browser, with a new random board every game. Play with friends on one phone, against bots, or online with a room code.",
     tools: "HTML, CSS, JavaScript",
