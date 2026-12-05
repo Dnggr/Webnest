@@ -115,12 +115,12 @@ export const projects = [
     url: "https://dragoon-six.vercel.app",
   },
   {
-    name: "Snakes and Ladders",
-    image: "/projects/snakes-and-ladders.png",
+    name: "RentMap",
+    image: "/projects/rentmap.png",
     kind: "Personal project",
-    text: "The board game in the browser, with a new random board every game. Play with friends on one phone, against bots, or online with a room code.",
-    tools: "HTML, CSS, JavaScript",
+    text: "A platform for users to list and find rental properties in their area. Features include property listings, search filters, and a messaging system for communication between landlords and tenants.",
+    tools: "React, Node.js, MongoDB",
     by: "Yoshi",
-    url: "https://snl-lovat.vercel.app",
+    url: "https://webnest-ph.vercel.app",
   },
 ];
