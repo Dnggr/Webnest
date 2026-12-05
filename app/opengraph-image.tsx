@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { site } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export const alt = `${site.name} logo and tagline`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

@@ -115,12 +115,12 @@ export const projects = [
     url: "https://dragoon-six.vercel.app",
   },
   {
-    name: "Snakes and Ladders",
-    image: "/projects/snakes-and-ladders.png",
+    name: "RentMap",
+    image: "/projects/rentmap.png",
     kind: "Personal project",
-    text: "The board game in the browser, with a new random board every game. Play with friends on one phone, against bots, or online with a room code.",
-    tools: "HTML, CSS, JavaScript",
+    text: "A live map for finding a place to stay anywhere in Luzon. See hotels, resorts and guest houses on one map, check what is open right now, compare nightly prices, look at the street outside and explore the neighbourhood in 3D.",
+    tools: "HTML, CSS, JavaScript, OpenStreetMap",
     by: "Yoshi",
-    url: "https://snl-lovat.vercel.app",
+    url: "https://rentmap-rust.vercel.app",
   },
 ];
