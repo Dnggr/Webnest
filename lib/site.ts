@@ -35,6 +35,14 @@ export const team = [
     github: "",
     email: "yoshiakialegria1@gmail.com",
   },
+  {
+    name: "John Jewelry Dela Cruz",
+    role: "Developer",
+    text: "Helps build and debug our projects, working on screens, Firebase setup and fixing technical problems.",
+    tools: "Git and GitHub, MySQL, Firebase",
+    github: "https://github.com/JWLRy-Stud",
+    email: "",
+  },
 ];
 
 export const services = [
@@ -94,7 +102,7 @@ export const projects = [
     kind: "School capstone project, 2026",
     text: "A web app that teaches beginners American Sign Language. It has video lessons, quizzes, progress tracking, and camera practice that follows your hand as you sign.",
     tools: "HTML, CSS, JavaScript, Firebase, MediaPipe, TensorFlow.js",
-    by: "Mark and Joshua",
+    by: "Mark, Joshua and John Jewelry",
     url: "",
   },
   {

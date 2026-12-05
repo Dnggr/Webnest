@@ -11,7 +11,7 @@ export function Team() {
           We are information technology students at Colegio de San Gabriel
           Arcangel in Bulacan. You talk directly to the people doing the work.
         </p>
-        <ul className="mt-14 grid gap-10 border-t border-line pt-10 md:grid-cols-3">
+        <ul className="mt-14 grid gap-10 border-t border-line pt-10 md:grid-cols-2 lg:grid-cols-4">
           {team.map((member) => (
             <li key={member.name}>
               <h3 className="font-display text-2xl font-bold">{member.name}</h3>
