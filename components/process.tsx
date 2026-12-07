@@ -11,7 +11,7 @@ export function Process() {
     <section id="process" className="bg-white">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
         <h2 className="reveal font-display text-4xl font-extrabold leading-none sm:text-5xl">
-          Online in 7 days
+          Online in about 7 days
         </h2>
         <ol className="mt-12 grid gap-8 lg:grid-cols-7 lg:gap-3">
           {steps.map((step, index) => (
