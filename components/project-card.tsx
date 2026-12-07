@@ -72,7 +72,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </span>
         <span className="mt-5 flex items-end justify-between gap-4">
           <span>
-            <span className="block text-sm font-semibold text-stone">
+            <span className="block text-sm font-semibold text-slate">
               {project.kind}
             </span>
             <span className="mt-1 block font-display text-2xl font-bold">
@@ -101,11 +101,11 @@ export function ProjectCard({ project }: { project: Project }) {
           />
           <div>
             <div className="flex items-start justify-between gap-4">
-              <div>
-                <p className="font-semibold text-stone">{project.kind}</p>
+              <div className="min-w-0">
+                <p className="font-semibold text-slate">{project.kind}</p>
                 <h3
                   id={titleId}
-                  className="mt-1 font-display text-3xl font-extrabold leading-none sm:text-4xl"
+                  className="mt-1 break-words font-display text-2xl font-extrabold leading-none sm:text-4xl"
                 >
                   {project.name}
                 </h3>
@@ -123,11 +123,11 @@ export function ProjectCard({ project }: { project: Project }) {
             </p>
             <dl className="mt-6 grid gap-4 border-t border-line pt-6 sm:grid-cols-2 lg:grid-cols-1">
               <div>
-                <dt className="text-sm font-semibold text-stone">Built by</dt>
+                <dt className="text-sm font-semibold text-slate">Built by</dt>
                 <dd className="mt-1">{project.by}</dd>
               </div>
               <div>
-                <dt className="text-sm font-semibold text-stone">Made with</dt>
+                <dt className="text-sm font-semibold text-slate">Made with</dt>
                 <dd className="mt-1">{project.tools}</dd>
               </div>
             </dl>

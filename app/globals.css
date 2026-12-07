@@ -48,6 +48,14 @@
   --color-paper: #f5f5f5;
 }
 
+main {
+  overflow-x: clip;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 :focus-visible {
   outline: 2px solid var(--color-ink);
   outline-offset: 2px;

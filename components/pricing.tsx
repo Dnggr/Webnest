@@ -21,7 +21,7 @@ export function Pricing() {
           </div>
           <div className="reveal">
             <dt className="font-display text-2xl font-bold">
-              A word of mouth
+              Word of mouth
             </dt>
             <dd className="mt-3 max-w-md leading-relaxed text-line">
               If you like your website, tell other business owners about us.
