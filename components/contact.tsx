@@ -14,7 +14,7 @@ export function Contact() {
           Message us and we will reply with what your website could look like
           and what it takes to get it online.
         </p>
-        <dl className="mt-12 grid gap-8 md:grid-cols-3">
+        <dl className="mt-12 flex flex-wrap gap-x-16 gap-y-8">
           <div className="reveal">
             <dt className="font-semibold text-silver">Messenger</dt>
             <dd className="mt-1">
@@ -26,8 +26,12 @@ export function Contact() {
           <div className="reveal">
             <dt className="font-semibold text-silver">Email</dt>
             <dd className="mt-1">
-              <a href={`mailto:${site.email}`} className={`${link} break-all`}>
-                {site.email}
+              <a
+                href={`mailto:${site.email}`}
+                className={`${link} break-words`}
+              >
+                {site.email.split("@")[0]}@<wbr />
+                {site.email.split("@")[1]}
               </a>
             </dd>
           </div>

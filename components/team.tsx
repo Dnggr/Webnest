@@ -17,7 +17,9 @@ export function Team() {
               <h3 className="font-display text-2xl font-bold">{member.name}</h3>
               <p className="mt-1 font-semibold text-stone">{member.role}</p>
               <p className="mt-4 leading-relaxed text-slate">{member.text}</p>
-              <p className="mt-4 leading-relaxed text-slate">Works with {member.tools}.</p>
+              <p className="mt-4 leading-relaxed text-slate">
+                Works with {member.tools}.
+              </p>
               {member.github && (
                 <a
                   href={member.github}
@@ -29,9 +31,10 @@ export function Team() {
               {member.email && (
                 <a
                   href={`mailto:${member.email}`}
-                  className="mt-4 inline-block break-all font-semibold underline underline-offset-4 hover:text-stone"
+                  className="mt-4 inline-block break-words font-semibold underline underline-offset-4 hover:text-stone"
                 >
-                  {member.email}
+                  {member.email.split("@")[0]}@<wbr />
+                  {member.email.split("@")[1]}
                 </a>
               )}
             </li>
