@@ -7,7 +7,6 @@ export const site = {
   messenger: "https://m.me/Webnest.Incorp",
   email: "incwebnest@gmail.com",
   phone: "",
-  tawk: { propertyId: "6b120fbafec45a3cf95acc49", widgetId: "1k8v8qsa7" },
 };
 
 export const team = [
@@ -16,8 +15,8 @@ export const team = [
     role: "Full-stack developer",
     text: "Builds web and mobile apps from end to end, from the screens people use to the database behind them.",
     tools: "JavaScript, Flutter, Supabase, PostgreSQL",
-    github: "https://github.com/Dnggr",
-    email: "",
+    github: "",
+    email: "manlangitjohnjoshua@gmail.com",
   },
   {
     name: "Mark Angelo Jocson",
@@ -122,5 +121,32 @@ export const projects = [
     tools: "HTML, CSS, JavaScript, OpenStreetMap",
     by: "Yoshi",
     url: "https://rentmap-rust.vercel.app",
+  },
+  {
+    name: "Build and Break",
+    image: "/projects/build-and-break.png",
+    kind: "Team project, 2026",
+    text: "Learn how a computer goes together by building one in 3D. Press the power button and it boots, beeps, smokes or explodes, and tells you why. You can also fix broken PCs, laptops and printers.",
+    tools: "Next.js, TypeScript, React Three Fiber, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://build-and-break-five.vercel.app",
+  },
+  {
+    name: "Rulve",
+    image: "/projects/rulve.png",
+    kind: "Team project, 2026",
+    text: "Scan or enter a scrambled Rubik's cube, watch it solve on a 3D cube, and learn each move. It covers beginner to advanced methods and has a timer and a trainer.",
+    tools: "Next.js, TypeScript, Three.js, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://rulve.vercel.app",
+  },
+  {
+    name: "NetLearning",
+    image: "/projects/netlearning.png",
+    kind: "Team project, 2026",
+    text: "A free networking course you learn by doing. Send a packet, build a network in a browser lab, practice subnetting and take a timed test. Nothing to install.",
+    tools: "Next.js, TypeScript, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://netlearning.vercel.app",
   },
 ];

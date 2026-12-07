@@ -10,7 +10,7 @@ export function Footer() {
           alt={site.name}
           width={568}
           height={360}
-          className="h-20 w-auto"
+          className="h-20 w-auto dark:invert"
         />
         <p className="text-slate">{site.tagline}</p>
       </div>

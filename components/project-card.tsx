@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useId, useRef } from "react";
+import { useId, useRef, useState } from "react";
 
 type Project = {
   name: string;
@@ -22,6 +22,8 @@ function Frame({
   sizes: string;
   alt: string;
 }) {
+  const [loaded, setLoaded] = useState(false);
+
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-white">
       <div
@@ -43,7 +45,8 @@ function Frame({
         width={1264}
         height={790}
         sizes={sizes}
-        className="h-auto w-full"
+        onLoad={() => setLoaded(true)}
+        className={`aspect-[1264/790] h-auto w-full ${loaded ? "" : "skeleton"}`}
       />
     </div>
   );
@@ -88,7 +91,7 @@ export function ProjectCard({ project }: { project: Project }) {
           if (event.target === event.currentTarget) event.currentTarget.close();
         }}
         aria-labelledby={titleId}
-        className="m-auto w-[calc(100%-2.5rem)] max-w-5xl rounded-3xl bg-paper p-0 text-ink backdrop:bg-ink/70"
+        className="m-auto w-[calc(100%-2.5rem)] max-w-5xl rounded-3xl bg-paper p-0 text-ink backdrop:bg-ink/70 dark:backdrop:bg-paper/80"
       >
         <div className="grid gap-6 p-5 sm:p-8 lg:grid-cols-[3fr_2fr] lg:items-center lg:gap-10">
           <Frame
