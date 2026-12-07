@@ -61,7 +61,7 @@ There is no fixed price for now. You pay what fits your business, and we agree o
 
 ## Site features
 
-- Light and dark theme. The first visit follows the device setting, and the toggle in the header remembers the choice.
+- Light and dark theme, including the top of the page. The first visit follows the device setting, and the toggle in the header remembers the choice.
 - Content morphs into place as you scroll, with a progress bar at the top of the page. Motion is turned off when the device asks for reduced motion.
 - Project cards open a popup with details and a link to the live site.
 - Project screenshots show a loading skeleton until they appear.

@@ -17,7 +17,7 @@ export default function Home() {
         aria-hidden="true"
         className="progress fixed inset-x-0 top-0 z-50 h-1 bg-stone"
       />
-      <div className="always-dark bg-linear-to-br from-ink to-graphite text-white">
+      <div className="flip bg-linear-to-br from-ink to-graphite text-white">
         <Header />
         <Hero />
       </div>

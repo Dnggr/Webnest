@@ -21,7 +21,7 @@ export function Header() {
           width={345}
           height={160}
           priority
-          className="h-9 w-auto invert"
+          className="h-9 w-auto dark:invert"
         />
       </a>
       <nav aria-label="Main" className="flex items-center gap-4 md:gap-7">
