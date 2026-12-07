@@ -6,6 +6,7 @@ import { Hero } from "@/components/hero";
 import { Pricing } from "@/components/pricing";
 import { Process } from "@/components/process";
 import { Projects } from "@/components/projects";
+import { ScrollReveal } from "@/components/scroll-reveal";
 import { Services } from "@/components/services";
 import { Team } from "@/components/team";
 
@@ -30,6 +31,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <ScrollReveal />
     </>
   );
 }
