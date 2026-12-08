@@ -123,6 +123,15 @@ export const projects = [
     url: "https://rentmap-rust.vercel.app",
   },
   {
+    name: "TaskFlow",
+    image: "/projects/taskflow.png",
+    kind: "Personal project",
+    text: "A simple task manager. Add tasks with deadlines, track what is pending, in progress or done, see them on a calendar and set tasks to repeat. It can remind you when something is due.",
+    tools: "HTML, CSS, JavaScript",
+    by: "Yoshi",
+    url: "https://taskmanagement-kappa-one.vercel.app",
+  },
+  {
     name: "Build & Break",
     image: "/projects/build-and-break.png",
     kind: "Team project, 2026",
