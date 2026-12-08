@@ -7,7 +7,6 @@ export const site = {
   messenger: "https://m.me/Webnest.Incorp",
   email: "incwebnest@gmail.com",
   phone: "",
-  tawk: { propertyId: "6b120fbafec45a3cf95acc49", widgetId: "1k8v8qsa7" },
 };
 
 export const team = [
@@ -15,15 +14,15 @@ export const team = [
     name: "John Joshua Manlangit",
     role: "Full-stack developer",
     text: "Builds web and mobile apps from end to end, from the screens people use to the database behind them.",
-    tools: "JavaScript, Flutter, Supabase, PostgreSQL",
-    github: "https://github.com/Dnggr",
-    email: "",
+    tools: "JavaScript, Flutter, Supabase and PostgreSQL",
+    github: "",
+    email: "manlangitjohnjoshua@gmail.com",
   },
   {
     name: "Mark Angelo Jocson",
     role: "Front-end developer",
     text: "Builds the parts of a website people see and use, and makes sure they are fast and work well on phones.",
-    tools: "HTML, CSS, JavaScript, Firebase",
+    tools: "HTML, CSS, JavaScript and Firebase",
     github: "https://github.com/j0csxy",
     email: "",
   },
@@ -38,8 +37,8 @@ export const team = [
   {
     name: "John Jewelry Dela Cruz",
     role: "Developer",
-    text: "Helps build and debug our projects, working on screens, Firebase setup and fixing technical problems.",
-    tools: "Git and GitHub, MySQL, Firebase",
+    text: "Helps build and debug our projects, from screens and Firebase setup to fixing technical problems.",
+    tools: "Git and GitHub, MySQL and Firebase",
     github: "https://github.com/JWLRy-Stud",
     email: "",
   },
@@ -118,9 +117,43 @@ export const projects = [
     name: "RentMap",
     image: "/projects/rentmap.png",
     kind: "Personal project",
+<<<<<<< HEAD
     text: "A platform for users to list and find rental properties in their area. Features include property listings, search filters, and a messaging system for communication between landlords and tenants.",
     tools: "React, Node.js, MongoDB",
     by: "Yoshi",
     url: "https://webnest-ph.vercel.app",
+=======
+    text: "A live map for finding a place to stay anywhere in Luzon. See hotels, resorts and guest houses on one map, check what is open right now, compare nightly prices, look at the street outside and explore the neighborhood in 3D.",
+    tools: "HTML, CSS, JavaScript, OpenStreetMap",
+    by: "Yoshi",
+    url: "https://rentmap-rust.vercel.app",
+  },
+  {
+    name: "Build & Break",
+    image: "/projects/build-and-break.png",
+    kind: "Team project, 2026",
+    text: "Learn how a computer goes together by building one in 3D. Press the power button and it boots, beeps, smokes or explodes, and tells you why. You can also fix broken PCs, laptops and printers.",
+    tools: "Next.js, TypeScript, React Three Fiber, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://build-and-break-five.vercel.app",
+  },
+  {
+    name: "Rulve",
+    image: "/projects/rulve.png",
+    kind: "Team project, 2026",
+    text: "Scan or enter a scrambled Rubik's cube, watch it solve on a 3D cube, and learn each move. It covers beginner to advanced methods and has a timer and a trainer.",
+    tools: "Next.js, TypeScript, Three.js, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://rulve.vercel.app",
+  },
+  {
+    name: "NetLearning",
+    image: "/projects/netlearning.png",
+    kind: "Team project, 2026",
+    text: "A free networking course you learn by doing. Send a packet, build a network in a browser lab, practice subnetting and take a timed test. Nothing to install.",
+    tools: "Next.js, TypeScript, Tailwind CSS",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
+    url: "https://netlearning.vercel.app",
+>>>>>>> 602aa0dcc9910f4fa823f97f1304707813a1f617
   },
 ];

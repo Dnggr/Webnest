@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useId, useRef } from "react";
+import { useId, useRef, useState } from "react";
 
 type Project = {
   name: string;
@@ -22,6 +22,8 @@ function Frame({
   sizes: string;
   alt: string;
 }) {
+  const [loaded, setLoaded] = useState(false);
+
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-white">
       <div
@@ -43,7 +45,8 @@ function Frame({
         width={1264}
         height={790}
         sizes={sizes}
-        className="h-auto w-full"
+        onLoad={() => setLoaded(true)}
+        className={`aspect-[1264/790] h-auto w-full ${loaded ? "" : "skeleton"}`}
       />
     </div>
   );
@@ -69,7 +72,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </span>
         <span className="mt-5 flex items-end justify-between gap-4">
           <span>
-            <span className="block text-sm font-semibold text-stone">
+            <span className="block text-sm font-semibold text-slate">
               {project.kind}
             </span>
             <span className="mt-1 block font-display text-2xl font-bold">
@@ -88,7 +91,7 @@ export function ProjectCard({ project }: { project: Project }) {
           if (event.target === event.currentTarget) event.currentTarget.close();
         }}
         aria-labelledby={titleId}
-        className="m-auto w-[calc(100%-2.5rem)] max-w-5xl rounded-3xl bg-paper p-0 text-ink backdrop:bg-ink/70"
+        className="m-auto w-[calc(100%-2.5rem)] max-w-5xl rounded-3xl bg-paper p-0 text-ink backdrop:bg-ink/70 dark:backdrop:bg-paper/80"
       >
         <div className="grid gap-6 p-5 sm:p-8 lg:grid-cols-[3fr_2fr] lg:items-center lg:gap-10">
           <Frame
@@ -98,11 +101,11 @@ export function ProjectCard({ project }: { project: Project }) {
           />
           <div>
             <div className="flex items-start justify-between gap-4">
-              <div>
-                <p className="font-semibold text-stone">{project.kind}</p>
+              <div className="min-w-0">
+                <p className="font-semibold text-slate">{project.kind}</p>
                 <h3
                   id={titleId}
-                  className="mt-1 font-display text-3xl font-extrabold leading-none sm:text-4xl"
+                  className="mt-1 break-words font-display text-2xl font-extrabold leading-none sm:text-4xl"
                 >
                   {project.name}
                 </h3>
@@ -120,11 +123,11 @@ export function ProjectCard({ project }: { project: Project }) {
             </p>
             <dl className="mt-6 grid gap-4 border-t border-line pt-6 sm:grid-cols-2 lg:grid-cols-1">
               <div>
-                <dt className="text-sm font-semibold text-stone">Built by</dt>
+                <dt className="text-sm font-semibold text-slate">Built by</dt>
                 <dd className="mt-1">{project.by}</dd>
               </div>
               <div>
-                <dt className="text-sm font-semibold text-stone">Made with</dt>
+                <dt className="text-sm font-semibold text-slate">Made with</dt>
                 <dd className="mt-1">{project.tools}</dd>
               </div>
             </dl>

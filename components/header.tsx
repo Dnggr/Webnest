@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { site } from "@/lib/site";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
   { href: "#services", label: "Services" },
@@ -20,10 +21,10 @@ export function Header() {
           width={345}
           height={160}
           priority
-          className="h-9 w-auto invert"
+          className="h-9 w-auto dark:invert"
         />
       </a>
-      <nav aria-label="Main" className="flex items-center gap-7">
+      <nav aria-label="Main" className="flex items-center gap-4 md:gap-7">
         {links.map((link) => (
           <a
             key={link.href}
@@ -39,6 +40,7 @@ export function Header() {
         >
           Message us
         </a>
+        <ThemeToggle />
       </nav>
     </header>
   );

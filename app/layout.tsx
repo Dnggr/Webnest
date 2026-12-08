@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
-import Script from "next/script";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -28,18 +27,23 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  const { propertyId, widgetId } = site.tawk;
   return (
-    <html lang="en" className={`${bricolage.variable} ${instrument.variable}`}>
+    <html
+      lang="en"
+      data-theme="light"
+      suppressHydrationWarning
+      className={`${bricolage.variable} ${instrument.variable}`}
+    >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`,
+          }}
+        />
+      </head>
       <body className="bg-paper font-sans text-ink antialiased">
         {children}
       </body>
-      {propertyId && widgetId && (
-        <Script
-          src={`https://embed.tawk.to/${propertyId}/${widgetId}`}
-          strategy="lazyOnload"
-        />
-      )}
     </html>
   );
 }
