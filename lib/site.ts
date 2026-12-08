@@ -125,10 +125,10 @@ export const projects = [
   {
     name: "TaskFlow",
     image: "/projects/taskflow.png",
-    kind: "Personal project",
+    kind: "Team project, 2026",
     text: "A simple task manager. Add tasks with deadlines, track what is pending, in progress or done, see them on a calendar and set tasks to repeat. It can remind you when something is due.",
     tools: "HTML, CSS, JavaScript",
-    by: "Yoshi",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
     url: "https://taskmanagement-kappa-one.vercel.app",
   },
   {
