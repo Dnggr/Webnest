@@ -117,12 +117,6 @@ export const projects = [
     name: "RentMap",
     image: "/projects/rentmap.png",
     kind: "Personal project",
-<<<<<<< HEAD
-    text: "A platform for users to list and find rental properties in their area. Features include property listings, search filters, and a messaging system for communication between landlords and tenants.",
-    tools: "React, Node.js, MongoDB",
-    by: "Yoshi",
-    url: "https://webnest-ph.vercel.app",
-=======
     text: "A live map for finding a place to stay anywhere in Luzon. See hotels, resorts and guest houses on one map, check what is open right now, compare nightly prices, look at the street outside and explore the neighborhood in 3D.",
     tools: "HTML, CSS, JavaScript, OpenStreetMap",
     by: "Yoshi",
@@ -154,6 +148,5 @@ export const projects = [
     tools: "Next.js, TypeScript, Tailwind CSS",
     by: "Joshua, Mark, Yoshi and John Jewelry",
     url: "https://netlearning.vercel.app",
->>>>>>> 602aa0dcc9910f4fa823f97f1304707813a1f617
   },
 ];
