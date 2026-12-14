@@ -123,6 +123,15 @@ export const projects = [
     url: "https://rentmap-rust.vercel.app",
   },
   {
+    name: "VetFinder PH",
+    image: "/projects/vetfinder.png",
+    kind: "Personal project",
+    text: "A finder for vet clinics in the Philippines. Search by city or service, show only clinics open 24 hours, see them on a 3D map and call or get directions in one tap. It uses sample clinic data for now.",
+    tools: "HTML, CSS, JavaScript, MapLibre GL",
+    by: "Yoshi",
+    url: "",
+  },
+  {
     name: "TaskFlow",
     image: "/projects/taskflow.png",
     kind: "Team project, 2026",
