@@ -132,6 +132,15 @@ export const projects = [
     url: "",
   },
   {
+    name: "High School Master Curriculum",
+    image: "/projects/highschoolmc.png",
+    kind: "Personal project",
+    text: "A self-study site for Grades 7 to 12 that follows the Philippine K to 12 subjects. Pick your grade and subjects, read the lessons, then take a test exam to see how much you learned. Your progress is saved in your browser.",
+    tools: "HTML, CSS, JavaScript",
+    by: "Yoshi",
+    url: "https://highschoolmc.vercel.app",
+  },
+  {
     name: "TaskFlow",
     image: "/projects/taskflow.png",
     kind: "Team project, 2026",
