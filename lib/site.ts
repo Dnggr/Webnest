@@ -125,19 +125,19 @@ export const projects = [
   {
     name: "VetFinder PH",
     image: "/projects/vetfinder.png",
-    kind: "Personal project",
+    kind: "Team project, 2026",
     text: "A finder for vet clinics in the Philippines. Search by city or service, show only clinics open 24 hours, see them on a 3D map and call or get directions in one tap. It uses sample clinic data for now.",
     tools: "HTML, CSS, JavaScript, MapLibre GL",
-    by: "Yoshi",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
     url: "",
   },
   {
     name: "High School Master Curriculum",
     image: "/projects/highschoolmc.png",
-    kind: "Personal project",
+    kind: "Team project, 2026",
     text: "A self-study site for Grades 7 to 12 that follows the Philippine K to 12 subjects. Pick your grade and subjects, read the lessons, then take a test exam to see how much you learned. Your progress is saved in your browser.",
     tools: "HTML, CSS, JavaScript",
-    by: "Yoshi",
+    by: "Joshua, Mark, Yoshi and John Jewelry",
     url: "https://highschoolmc.vercel.app",
   },
   {
