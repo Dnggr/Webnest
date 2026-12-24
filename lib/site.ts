@@ -129,7 +129,7 @@ export const projects = [
     text: "A finder for vet clinics in the Philippines. Search by city or service, show only clinics open 24 hours, see them on a 3D map and call or get directions in one tap. It uses sample clinic data for now.",
     tools: "HTML, CSS, JavaScript, MapLibre GL",
     by: "Joshua, Mark, Yoshi and John Jewelry",
-    url: "",
+    url: "https://vetfinder-ph.vercel.app",
   },
   {
     name: "High School Master Curriculum",
